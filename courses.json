@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:43:14.001Z",
+ "updated": "2026-12-28T22:31:45.484Z",
  "source": "https://www.masterscave.in/courses",
  "courses": [
   {
@@ -17,19 +17,6 @@
    "coupon": ""
   },
   {
-   "title": "COMPREHENSIVE NOTES for UGC NET| PAPER I & II",
-   "text": "Stop searching through random PDFs and videos. Get complete notes for Paper I and Paper II in one place, and spend your time studying instead of collecting material. · Covers Paper I and Paper II · Re",
-   "image": "https://cdn-wl-assets.classplus.co/production/single/ebqqxc/40670d31-e199-42ce-a0ba-640c6fdc72fe.webp",
-   "url": "https://www.masterscave.in/courses/938279",
-   "price": 4500,
-   "mrp": null,
-   "badge": "",
-   "tags": [
-    "FREE CONTENT"
-   ],
-   "coupon": ""
-  },
-  {
    "title": "10 FULL-LENGTH MOCK TESTS",
    "text": "10 full mocks. Walk into the exam ready. · Knowing the syllabus is one thing. Answering 150 questions in one sitting is another. Each mock covers Paper I and Paper II together, so you build speed, acc",
    "image": "https://cdn-wl-assets.classplus.co/production/single/ebqqxc/d7ccfd6d-95b8-440d-8b5d-c7db587215d6.webp",
@@ -40,6 +27,19 @@
    "tags": [
     "FREE CONTENT",
     "TESTS"
+   ],
+   "coupon": ""
+  },
+  {
+   "title": "COMPREHENSIVE NOTES for UGC NET| PAPER I & II",
+   "text": "Stop searching through random PDFs and videos. Get complete notes for Paper I and Paper II in one place, and spend your time studying instead of collecting material. · Covers Paper I and Paper II · Re",
+   "image": "https://cdn-wl-assets.classplus.co/production/single/ebqqxc/40670d31-e199-42ce-a0ba-640c6fdc72fe.webp",
+   "url": "https://www.masterscave.in/courses/938279",
+   "price": 4500,
+   "mrp": null,
+   "badge": "",
+   "tags": [
+    "FREE CONTENT"
    ],
    "coupon": ""
   }
